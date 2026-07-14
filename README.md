@@ -4,9 +4,6 @@ Xhentry is a high-end, cinematic web experience built to feel like a premium pro
 
 This project was designed to push the boundaries of visual storytelling on the web and to demonstrate what is possible when motion, composition, and product design come together with precision.
 
-![Hero Section] https://collection.cloudinary.com/dsocfmbdp/a950956bc39a2df92642e9a79ac21070
-![Features Section]https://collection.cloudinary.com/dsocfmbdp/1ca31d4fb12661eb38249e8687e8721e
-
 ---
 
 ## Overview
