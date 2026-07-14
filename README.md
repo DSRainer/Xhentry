@@ -2,6 +2,8 @@
 
 Xhentry is a high-end, cinematic web experience built to feel like a premium product launch site and a modern UI showcase in one. It blends bold typography, layered video, custom motion, and polished interaction design to create a website that feels more like an interactive digital experience than a traditional landing page.
 
+Live Link: https://xhentry.vercel.app/
+
 This project was designed to push the boundaries of visual storytelling on the web and to demonstrate what is possible when motion, composition, and product design come together with precision.
 
 ---
